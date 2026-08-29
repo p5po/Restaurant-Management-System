@@ -1,0 +1,12 @@
+restaurant_system
+*.exe
+*.out
+*.o
+build/
+
+receipt_order_*.txt
+inventory_data.txt
+
+.DS_Store
+.vscode/
+.idea/
